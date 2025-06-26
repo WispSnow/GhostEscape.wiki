@@ -8,7 +8,7 @@ Welcome to the GhostEscape wiki!
 ## 项目简介
 此项目为教学演示用途，配套教程：[视频](https://www.bilibili.com/video/BV1jf9XYQEhW/)，[文字](https://cppgamedev.top/courses/modular-ghost-escape)
 
->因网络时常不稳定，环境安装包及代码均可从[百度网盘](https://pan.baidu.com/s/16OuMaAqehGjzSoMS19zNcA?pwd=5brp)中下载。如果使用`Library.zip`，则只需要配置环境变量即可（代码版本可能落后于Github仓库）
+>因网络时常不稳定，环境安装包及代码均可从[百度网盘](https://pan.baidu.com/s/16OuMaAqehGjzSoMS19zNcA?pwd=5brp)中下载（代码版本可能落后于Github仓库）。如果使用`Library.zip`，则只需要配置环境变量即可，但是只支持64位系统与MSVS编译器（建议优先尝试手动编译，兼容性最好）。
 
 提示：仓库中包含了所有课节的代码，你可以根据视频教程的进度查找对应的代码。<img src="https://theorhythm.top/gamedev/tags.png" style='width: 400px;' />
 <img src="https://theorhythm.top/gamedev/download.png" style='width: 800px;' />
