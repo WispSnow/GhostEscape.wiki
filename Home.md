@@ -10,6 +10,8 @@ Welcome to the GhostEscape wiki!
 
 >因网络时常不稳定，环境安装包及代码均可从[百度网盘](https://pan.baidu.com/s/16OuMaAqehGjzSoMS19zNcA?pwd=5brp)中下载（代码版本可能落后于Github仓库）。如果使用`Library.zip`，则只需要配置环境变量即可，但是只支持64位系统与MSVS编译器（建议优先尝试手动编译，兼容性最好）。
 
+>特别提示：由于SDL_mixer正式版尚未发布，7月中以后的测试版与教程代码不再兼容。如果要自己编译SDL_mixer的话，可以从百度网盘下载教程版本: `https://pan.baidu.com/s/1A-aOQJOLj-1Pt6mIfYg-rw?pwd=pegv`，已下载好所有external中的依赖，可直接编译。（注意SDL3主库的版本选择3.3以下，以确保兼容性，建议直接使用《开篇》视频下方给出的网盘中的版本）。
+
 提示：仓库中包含了所有课节的代码，你可以根据视频教程的进度查找对应的代码。<img src="https://theorhythm.top/gamedev/tags.png" style='width: 400px;' />
 <img src="https://theorhythm.top/gamedev/download.png" style='width: 800px;' />
 
