@@ -18,6 +18,8 @@ Welcome to the GhostEscape wiki!
 或者使用Git更加方便地查看代码，参考此教程：[利用Git快速查看课节代码](https://www.bilibili.com/video/BV1H7KGerEAa/)
 
 ## 环境配置
+> 这里提供的是经典安装方法的教程，与视频教程一致。网盘中也提供了新的智能配置方法，参考其中的说明文件
+
 请根据你自己的平台（Linux、MacOS、Windows）参考各自的配置方法。
 <img src="https://theorhythm.top/gamedev/GE/de0aeb654956613ce73dfbe60156be34.png" />
 其中C++编译器、CMake、SDL、VS Code的安装方法及相关配置已经在上一期教程中说明，请参见 [Github仓库](https://github.com/WispSnow/SDLShooter) 或 视频演示（[环境安装](https://www.bilibili.com/video/BV1KkCFY4EKH/)、[VScode配置](https://www.bilibili.com/video/BV17bCBYSEAY)、[CMake配置](https://www.bilibili.com/video/BV19CCHYNEvQ)）。**但是要特别注意，SDL的版本需要是“SDL3”而非“SDL2”。** SDL2版本只适用于上一期教程。
